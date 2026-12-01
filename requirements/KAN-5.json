@@ -1,0 +1,21 @@
+{
+  "issue": "KAN-5",
+  "summary": "Test Scenarios - 2",
+  "sourceStatus": "In Progress",
+  "originalDescription": "Given I am successfully logged into the JobServer as in KAN-4\n\nWhen I click on “Quick Search”\n\nAnd enter “SnowFlake Developer” in Keywords\n\nAnd enter “London , Edinburgh” in Location(s)\n\nAnd I click on “search”\n\nThen the search should be successful",
+  "acceptanceCriteria": [
+    { "id": "KAN-5-AC-01", "originalText": "Given I am successfully logged into the JobServer as in KAN-4" },
+    { "id": "KAN-5-AC-02", "originalText": "When I click on “Quick Search”" },
+    { "id": "KAN-5-AC-03", "originalText": "And enter “SnowFlake Developer” in Keywords" },
+    { "id": "KAN-5-AC-04", "originalText": "And enter “London , Edinburgh” in Location(s)" },
+    { "id": "KAN-5-AC-05", "originalText": "And I click on “search”" },
+    { "id": "KAN-5-AC-06", "originalText": "Then the search should be successful" }
+  ],
+  "resolvedClarifications": [
+    "London and Edinburgh are entered as two comma-separated locations: \"London , Edinburgh\"."
+  ],
+  "ambiguities": [
+    "The exact post-login URL or heading is not provided.",
+    "Success has no measurable expected result beyond the search being successful."
+  ]
+}
